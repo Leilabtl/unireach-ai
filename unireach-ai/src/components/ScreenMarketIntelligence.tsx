@@ -51,11 +51,8 @@ interface KpiData {
 
 function KpiCard({ label, value, sub, trend }: KpiData) {
   const [display, setDisplay] = useState(0);
-  const started = useRef(false);
 
   useEffect(() => {
-    if (started.current) return;
-    started.current = true;
     let start = 0;
     const step = Math.ceil(value / 40);
     const t = setInterval(() => {

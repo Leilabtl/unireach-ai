@@ -17,6 +17,8 @@ Also recognised for:
 
 We designed and built this project together during the hackathon.
 
+![Market intelligence view with sample data](docs/market-intelligence.png)
+
 ## The problem
 
 Finnish universities need international students while their budgets are shrinking. Recruitment teams have to decide which countries to focus on, which channels to use there, and how to answer every applicant in time. The case for this prototype was South-Eastern Finland University of Applied Sciences (Xamk).
@@ -31,6 +33,8 @@ UniReach AI connects four steps, each handled by its own agent:
 | **Marketing strategy** | Suggests channels and messages for each country, including radio and SMS where internet access is limited |
 | **Lead routing** | Sends each interested student to the right department, based on the chosen field of study |
 | **Admissions chat** | Answers questions about fees, scholarships, housing and entrance exams |
+
+![Admin dashboard with sample data](docs/admin-dashboard.png)
 
 An admin dashboard brings the results together, with an ethical recruitment checklist covering transparency, fair practice and student protection.
 
